@@ -1,0 +1,47 @@
+com.example.upisplit.app-jetified-ui-graphics-release-0 C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\048cc6db1644ec702c988c5839243d10\transformed\jetified-ui-graphics-release\res
+com.example.upisplit.app-jetified-material3-1.1.1-1 C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\0556f004262f6c73a8941e13fc846507\transformed\jetified-material3-1.1.1\res
+com.example.upisplit.app-jetified-material-icons-extended-release-2 C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\0f9ff3f45ff53f61fa023ce8f9938927\transformed\jetified-material-icons-extended-release\res
+com.example.upisplit.app-jetified-runtime-release-3 C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\1716cee81c79dd5fd53bd5082f2551aa\transformed\jetified-runtime-release\res
+com.example.upisplit.app-jetified-ui-tooling-data-release-4 C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\215e6fe38fd69cdeeac398d485a541f1\transformed\jetified-ui-tooling-data-release\res
+com.example.upisplit.app-jetified-ui-util-release-5 C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\23a9ba9f58aca8d6218aa0e20fa923a7\transformed\jetified-ui-util-release\res
+com.example.upisplit.app-jetified-savedstate-ktx-1.2.1-6 C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\286befd98ebe339e3e053c674e61808a\transformed\jetified-savedstate-ktx-1.2.1\res
+com.example.upisplit.app-lifecycle-viewmodel-2.7.0-7 C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\2a726b5b72bb734d76dc2ea096a0d47b\transformed\lifecycle-viewmodel-2.7.0\res
+com.example.upisplit.app-jetified-emoji2-1.4.0-8 C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\2fc8f12f4cd9c22bfc72e3302f01753b\transformed\jetified-emoji2-1.4.0\res
+com.example.upisplit.app-jetified-ui-release-9 C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\33bc414d5fb9a12f0cbac9fbe10d145b\transformed\jetified-ui-release\res
+com.example.upisplit.app-jetified-ui-tooling-preview-release-10 C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\4b7472fa524efeb9c0ea89584cd57708\transformed\jetified-ui-tooling-preview-release\res
+com.example.upisplit.app-lifecycle-runtime-2.7.0-11 C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\563a3fe9899f086f1a4887b621b0d1a5\transformed\lifecycle-runtime-2.7.0\res
+com.example.upisplit.app-jetified-foundation-layout-release-12 C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\598417b6f7a61dc519bbc5829e9d6f44\transformed\jetified-foundation-layout-release\res
+com.example.upisplit.app-jetified-material-release-13 C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\5cabaf17790f216ac609b668f35e74fb\transformed\jetified-material-release\res
+com.example.upisplit.app-jetified-activity-1.8.2-14 C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\7bb129eb3d6e39d1007b7c565bf3988b\transformed\jetified-activity-1.8.2\res
+com.example.upisplit.app-jetified-ui-unit-release-15 C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\7d152cdd03943db031a6d36af58cfa5d\transformed\jetified-ui-unit-release\res
+com.example.upisplit.app-jetified-customview-poolingcontainer-1.0.0-16 C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\858e4b4173d95bfa958e938cd451a028\transformed\jetified-customview-poolingcontainer-1.0.0\res
+com.example.upisplit.app-jetified-startup-runtime-1.1.1-17 C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\8c75c14c5695827d609ecd5d2823288e\transformed\jetified-startup-runtime-1.1.1\res
+com.example.upisplit.app-jetified-material-icons-core-release-18 C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\96db4a08a0fce69db2e61e30e967fb8c\transformed\jetified-material-icons-core-release\res
+com.example.upisplit.app-jetified-ui-test-manifest-1.5.0-19 C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\9b749664e80c8a9cc9949500f651e5af\transformed\jetified-ui-test-manifest-1.5.0\res
+com.example.upisplit.app-jetified-activity-ktx-1.8.2-20 C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\9c6c52d1256b249e2a88ce5c64ca33fc\transformed\jetified-activity-ktx-1.8.2\res
+com.example.upisplit.app-jetified-savedstate-1.2.1-21 C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\9cd3d278f793e71174557aeff230dd78\transformed\jetified-savedstate-1.2.1\res
+com.example.upisplit.app-jetified-lifecycle-viewmodel-savedstate-2.7.0-22 C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\a42c010f72136ba5c73916682c7adbae\transformed\jetified-lifecycle-viewmodel-savedstate-2.7.0\res
+com.example.upisplit.app-lifecycle-livedata-core-2.7.0-23 C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\a87c84264c7729903801beca01ddd4d4\transformed\lifecycle-livedata-core-2.7.0\res
+com.example.upisplit.app-jetified-ui-text-release-24 C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\a89b2e870c5e8ce43a1c188e7d835817\transformed\jetified-ui-text-release\res
+com.example.upisplit.app-jetified-foundation-release-25 C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\a9746492c925aaaaa95e87235d35c11f\transformed\jetified-foundation-release\res
+com.example.upisplit.app-jetified-core-ktx-1.12.0-26 C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\a9f1d543fb5122647167a2478ac4cbd2\transformed\jetified-core-ktx-1.12.0\res
+com.example.upisplit.app-jetified-lifecycle-process-2.7.0-27 C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\bef930d6e36706b6cccdbb588c3fac67\transformed\jetified-lifecycle-process-2.7.0\res
+com.example.upisplit.app-jetified-runtime-saveable-release-28 C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\c8815accbfc4cbfd003c75f37dcfd98f\transformed\jetified-runtime-saveable-release\res
+com.example.upisplit.app-jetified-ui-tooling-release-29 C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\c89d94fdf4c1b60295d5fdd89a46b39b\transformed\jetified-ui-tooling-release\res
+com.example.upisplit.app-jetified-lifecycle-viewmodel-ktx-2.7.0-30 C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\c8dc0221c2db5dd2deceb5f575ee32b8\transformed\jetified-lifecycle-viewmodel-ktx-2.7.0\res
+com.example.upisplit.app-jetified-lifecycle-runtime-ktx-2.7.0-31 C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\c99a4ef78cd164f2dcaa328db54f8b2b\transformed\jetified-lifecycle-runtime-ktx-2.7.0\res
+com.example.upisplit.app-jetified-ui-geometry-release-32 C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\ca67da5026e24491822be85cb51af857\transformed\jetified-ui-geometry-release\res
+com.example.upisplit.app-jetified-activity-compose-1.8.2-33 C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\ce822df17cd466b241eebbf84b2dcc35\transformed\jetified-activity-compose-1.8.2\res
+com.example.upisplit.app-jetified-annotation-experimental-1.3.0-34 C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\d2e000746f0af26c877328d1e2437fb5\transformed\jetified-annotation-experimental-1.3.0\res
+com.example.upisplit.app-core-runtime-2.2.0-35 C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\d7d37687df0033b78a678f862967034b\transformed\core-runtime-2.2.0\res
+com.example.upisplit.app-jetified-animation-release-36 C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\da0a9e8b9543c211362135d89474ca00\transformed\jetified-animation-release\res
+com.example.upisplit.app-jetified-animation-core-release-37 C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\df6a598806b5adb466346bc135cfe7ce\transformed\jetified-animation-core-release\res
+com.example.upisplit.app-jetified-profileinstaller-1.3.0-38 C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\f9953b3adf2f840cbb4137f28a684aab\transformed\jetified-profileinstaller-1.3.0\res
+com.example.upisplit.app-core-1.12.0-39 C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\fa491052a0c4e52c4bc12c333827ee1c\transformed\core-1.12.0\res
+com.example.upisplit.app-jetified-material-ripple-release-40 C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\fc640ecb30e2eee4280dafde239bc5f2\transformed\jetified-material-ripple-release\res
+com.example.upisplit.app-resValues-41 D:\ProjFinTech\UPI_Split_App\app\build\generated\res\resValues\debug
+com.example.upisplit.app-packageDebugResources-42 D:\ProjFinTech\UPI_Split_App\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.example.upisplit.app-packageDebugResources-43 D:\ProjFinTech\UPI_Split_App\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.example.upisplit.app-merged_res-44 D:\ProjFinTech\UPI_Split_App\app\build\intermediates\merged_res\debug
+com.example.upisplit.app-debug-45 D:\ProjFinTech\UPI_Split_App\app\src\debug\res
+com.example.upisplit.app-main-46 D:\ProjFinTech\UPI_Split_App\app\src\main\res

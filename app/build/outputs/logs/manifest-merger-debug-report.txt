@@ -1,0 +1,369 @@
+-- Merging decision tree log ---
+provider#androidx.core.content.FileProvider
+INJECTED from D:\ProjFinTech\UPI_Split_App\app\src\main\AndroidManifest.xml:37:9-45:20
+	android:grantUriPermissions
+		ADDED from D:\ProjFinTech\UPI_Split_App\app\src\main\AndroidManifest.xml:41:13-47
+	android:authorities
+		INJECTED from D:\ProjFinTech\UPI_Split_App\app\src\main\AndroidManifest.xml
+		ADDED from D:\ProjFinTech\UPI_Split_App\app\src\main\AndroidManifest.xml:39:13-60
+	android:exported
+		ADDED from D:\ProjFinTech\UPI_Split_App\app\src\main\AndroidManifest.xml:40:13-37
+	android:name
+		ADDED from D:\ProjFinTech\UPI_Split_App\app\src\main\AndroidManifest.xml:38:13-62
+manifest
+ADDED from D:\ProjFinTech\UPI_Split_App\app\src\main\AndroidManifest.xml:2:1-48:12
+INJECTED from D:\ProjFinTech\UPI_Split_App\app\src\main\AndroidManifest.xml:2:1-48:12
+INJECTED from D:\ProjFinTech\UPI_Split_App\app\src\main\AndroidManifest.xml:2:1-48:12
+INJECTED from D:\ProjFinTech\UPI_Split_App\app\src\main\AndroidManifest.xml:2:1-48:12
+MERGED from [androidx.compose.material3:material3:1.1.1] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\0556f004262f6c73a8941e13fc846507\transformed\jetified-material3-1.1.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.material:material-ripple-android:1.5.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\fc640ecb30e2eee4280dafde239bc5f2\transformed\jetified-material-ripple-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-icons-core-android:1.5.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\96db4a08a0fce69db2e61e30e967fb8c\transformed\jetified-material-icons-core-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-icons-extended-android:1.5.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\0f9ff3f45ff53f61fa023ce8f9938927\transformed\jetified-material-icons-extended-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-android:1.5.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\5cabaf17790f216ac609b668f35e74fb\transformed\jetified-material-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-core-android:1.5.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\df6a598806b5adb466346bc135cfe7ce\transformed\jetified-animation-core-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-android:1.5.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\da0a9e8b9543c211362135d89474ca00\transformed\jetified-animation-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.5.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\598417b6f7a61dc519bbc5829e9d6f44\transformed\jetified-foundation-layout-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-android:1.5.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\a9746492c925aaaaa95e87235d35c11f\transformed\jetified-foundation-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.5.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\215e6fe38fd69cdeeac398d485a541f1\transformed\jetified-ui-tooling-data-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-unit-android:1.5.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\7d152cdd03943db031a6d36af58cfa5d\transformed\jetified-ui-unit-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-geometry-android:1.5.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\ca67da5026e24491822be85cb51af857\transformed\jetified-ui-geometry-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-util-android:1.5.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\23a9ba9f58aca8d6218aa0e20fa923a7\transformed\jetified-ui-util-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-text-android:1.5.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\a89b2e870c5e8ce43a1c188e7d835817\transformed\jetified-ui-text-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.5.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\4b7472fa524efeb9c0ea89584cd57708\transformed\jetified-ui-tooling-preview-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.ui:ui-graphics-android:1.5.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\048cc6db1644ec702c988c5839243d10\transformed\jetified-ui-graphics-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-android:1.5.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\33bc414d5fb9a12f0cbac9fbe10d145b\transformed\jetified-ui-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-test-manifest:1.5.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\9b749664e80c8a9cc9949500f651e5af\transformed\jetified-ui-test-manifest-1.5.0\AndroidManifest.xml:17:1-28:12
+MERGED from [androidx.compose.ui:ui-tooling-android:1.5.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\c89d94fdf4c1b60295d5fdd89a46b39b\transformed\jetified-ui-tooling-release\AndroidManifest.xml:17:1-28:12
+MERGED from [androidx.activity:activity:1.8.2] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\7bb129eb3d6e39d1007b7c565bf3988b\transformed\jetified-activity-1.8.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.activity:activity-compose:1.8.2] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\ce822df17cd466b241eebbf84b2dcc35\transformed\jetified-activity-compose-1.8.2\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity-ktx:1.8.2] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\9c6c52d1256b249e2a88ce5c64ca33fc\transformed\jetified-activity-ktx-1.8.2\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\858e4b4173d95bfa958e938cd451a028\transformed\jetified-customview-poolingcontainer-1.0.0\AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.emoji2:emoji2:1.4.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\2fc8f12f4cd9c22bfc72e3302f01753b\transformed\jetified-emoji2-1.4.0\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\bef930d6e36706b6cccdbb588c3fac67\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\a87c84264c7729903801beca01ddd4d4\transformed\lifecycle-livedata-core-2.7.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\c8dc0221c2db5dd2deceb5f575ee32b8\transformed\jetified-lifecycle-viewmodel-ktx-2.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\2a726b5b72bb734d76dc2ea096a0d47b\transformed\lifecycle-viewmodel-2.7.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\286befd98ebe339e3e053c674e61808a\transformed\jetified-savedstate-ktx-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\9cd3d278f793e71174557aeff230dd78\transformed\jetified-savedstate-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\a42c010f72136ba5c73916682c7adbae\transformed\jetified-lifecycle-viewmodel-savedstate-2.7.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core-ktx:1.12.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\a9f1d543fb5122647167a2478ac4cbd2\transformed\jetified-core-ktx-1.12.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.autofill:autofill:1.0.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\dd5da972b5782f7d1bec18633b7fe6c1\transformed\jetified-autofill-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.core:core:1.12.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\fa491052a0c4e52c4bc12c333827ee1c\transformed\core-1.12.0\AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\563a3fe9899f086f1a4887b621b0d1a5\transformed\lifecycle-runtime-2.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.7.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\c99a4ef78cd164f2dcaa328db54f8b2b\transformed\jetified-lifecycle-runtime-ktx-2.7.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.5.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\c8815accbfc4cbfd003c75f37dcfd98f\transformed\jetified-runtime-saveable-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-android:1.5.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\1716cee81c79dd5fd53bd5082f2551aa\transformed\jetified-runtime-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\d2e000746f0af26c877328d1e2437fb5\transformed\jetified-annotation-experimental-1.3.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\c9731e88264decd125420fbcd5b4d039\transformed\interpolator-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\697f841a85e8602a977d7f3724799a35\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\d7d37687df0033b78a678f862967034b\transformed\core-runtime-2.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\f9953b3adf2f840cbb4137f28a684aab\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\8c75c14c5695827d609ecd5d2823288e\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\43a98697c65445bc58b35db784ccc54e\transformed\jetified-tracing-1.0.0\AndroidManifest.xml:17:1-24:12
+	package
+		INJECTED from D:\ProjFinTech\UPI_Split_App\app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from D:\ProjFinTech\UPI_Split_App\app\src\main\AndroidManifest.xml
+	xmlns:tools
+		ADDED from D:\ProjFinTech\UPI_Split_App\app\src\main\AndroidManifest.xml:3:5-51
+	android:versionCode
+		INJECTED from D:\ProjFinTech\UPI_Split_App\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from D:\ProjFinTech\UPI_Split_App\app\src\main\AndroidManifest.xml:2:11-69
+uses-permission#android.permission.INTERNET
+ADDED from D:\ProjFinTech\UPI_Split_App\app\src\main\AndroidManifest.xml:5:5-67
+	android:name
+		ADDED from D:\ProjFinTech\UPI_Split_App\app\src\main\AndroidManifest.xml:5:22-64
+uses-permission#android.permission.READ_SMS
+ADDED from D:\ProjFinTech\UPI_Split_App\app\src\main\AndroidManifest.xml:6:5-67
+	android:name
+		ADDED from D:\ProjFinTech\UPI_Split_App\app\src\main\AndroidManifest.xml:6:22-64
+uses-permission#android.permission.RECEIVE_SMS
+ADDED from D:\ProjFinTech\UPI_Split_App\app\src\main\AndroidManifest.xml:7:5-70
+	android:name
+		ADDED from D:\ProjFinTech\UPI_Split_App\app\src\main\AndroidManifest.xml:7:22-67
+uses-permission#android.permission.READ_CONTACTS
+ADDED from D:\ProjFinTech\UPI_Split_App\app\src\main\AndroidManifest.xml:8:5-72
+	android:name
+		ADDED from D:\ProjFinTech\UPI_Split_App\app\src\main\AndroidManifest.xml:8:22-69
+uses-permission#android.permission.POST_NOTIFICATIONS
+ADDED from D:\ProjFinTech\UPI_Split_App\app\src\main\AndroidManifest.xml:9:5-77
+	android:name
+		ADDED from D:\ProjFinTech\UPI_Split_App\app\src\main\AndroidManifest.xml:9:22-74
+application
+ADDED from D:\ProjFinTech\UPI_Split_App\app\src\main\AndroidManifest.xml:11:5-46:19
+INJECTED from D:\ProjFinTech\UPI_Split_App\app\src\main\AndroidManifest.xml:11:5-46:19
+MERGED from [androidx.compose.ui:ui-test-manifest:1.5.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\9b749664e80c8a9cc9949500f651e5af\transformed\jetified-ui-test-manifest-1.5.0\AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-test-manifest:1.5.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\9b749664e80c8a9cc9949500f651e5af\transformed\jetified-ui-test-manifest-1.5.0\AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.5.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\c89d94fdf4c1b60295d5fdd89a46b39b\transformed\jetified-ui-tooling-release\AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.5.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\c89d94fdf4c1b60295d5fdd89a46b39b\transformed\jetified-ui-tooling-release\AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.emoji2:emoji2:1.4.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\2fc8f12f4cd9c22bfc72e3302f01753b\transformed\jetified-emoji2-1.4.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.4.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\2fc8f12f4cd9c22bfc72e3302f01753b\transformed\jetified-emoji2-1.4.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\bef930d6e36706b6cccdbb588c3fac67\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\bef930d6e36706b6cccdbb588c3fac67\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.12.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\fa491052a0c4e52c4bc12c333827ee1c\transformed\core-1.12.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.12.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\fa491052a0c4e52c4bc12c333827ee1c\transformed\core-1.12.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\697f841a85e8602a977d7f3724799a35\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\697f841a85e8602a977d7f3724799a35\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\f9953b3adf2f840cbb4137f28a684aab\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\f9953b3adf2f840cbb4137f28a684aab\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\8c75c14c5695827d609ecd5d2823288e\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\8c75c14c5695827d609ecd5d2823288e\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+	android:extractNativeLibs
+		INJECTED from D:\ProjFinTech\UPI_Split_App\app\src\main\AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.12.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\fa491052a0c4e52c4bc12c333827ee1c\transformed\core-1.12.0\AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from D:\ProjFinTech\UPI_Split_App\app\src\main\AndroidManifest.xml:17:9-35
+	android:label
+		ADDED from D:\ProjFinTech\UPI_Split_App\app\src\main\AndroidManifest.xml:16:9-41
+	android:fullBackupContent
+		ADDED from D:\ProjFinTech\UPI_Split_App\app\src\main\AndroidManifest.xml:14:9-54
+	tools:targetApi
+		ADDED from D:\ProjFinTech\UPI_Split_App\app\src\main\AndroidManifest.xml:19:9-29
+	android:icon
+		ADDED from D:\ProjFinTech\UPI_Split_App\app\src\main\AndroidManifest.xml:15:9-45
+	android:allowBackup
+		ADDED from D:\ProjFinTech\UPI_Split_App\app\src\main\AndroidManifest.xml:12:9-35
+	android:theme
+		ADDED from D:\ProjFinTech\UPI_Split_App\app\src\main\AndroidManifest.xml:18:9-49
+	android:dataExtractionRules
+		ADDED from D:\ProjFinTech\UPI_Split_App\app\src\main\AndroidManifest.xml:13:9-65
+activity#com.example.upisplit.MainActivity
+ADDED from D:\ProjFinTech\UPI_Split_App\app\src\main\AndroidManifest.xml:20:9-29:20
+	android:label
+		ADDED from D:\ProjFinTech\UPI_Split_App\app\src\main\AndroidManifest.xml:23:13-45
+	android:exported
+		ADDED from D:\ProjFinTech\UPI_Split_App\app\src\main\AndroidManifest.xml:22:13-36
+	android:theme
+		ADDED from D:\ProjFinTech\UPI_Split_App\app\src\main\AndroidManifest.xml:24:13-53
+	android:name
+		ADDED from D:\ProjFinTech\UPI_Split_App\app\src\main\AndroidManifest.xml:21:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from D:\ProjFinTech\UPI_Split_App\app\src\main\AndroidManifest.xml:25:13-28:29
+action#android.intent.action.MAIN
+ADDED from D:\ProjFinTech\UPI_Split_App\app\src\main\AndroidManifest.xml:26:17-69
+	android:name
+		ADDED from D:\ProjFinTech\UPI_Split_App\app\src\main\AndroidManifest.xml:26:25-66
+category#android.intent.category.LAUNCHER
+ADDED from D:\ProjFinTech\UPI_Split_App\app\src\main\AndroidManifest.xml:27:17-77
+	android:name
+		ADDED from D:\ProjFinTech\UPI_Split_App\app\src\main\AndroidManifest.xml:27:27-74
+receiver#com.example.upisplit.SmsReceiver
+ADDED from D:\ProjFinTech\UPI_Split_App\app\src\main\AndroidManifest.xml:31:9-35:20
+	android:exported
+		ADDED from D:\ProjFinTech\UPI_Split_App\app\src\main\AndroidManifest.xml:31:47-70
+	android:name
+		ADDED from D:\ProjFinTech\UPI_Split_App\app\src\main\AndroidManifest.xml:31:19-46
+intent-filter#action:name:android.provider.Telephony.SMS_RECEIVED
+ADDED from D:\ProjFinTech\UPI_Split_App\app\src\main\AndroidManifest.xml:32:13-34:29
+action#android.provider.Telephony.SMS_RECEIVED
+ADDED from D:\ProjFinTech\UPI_Split_App\app\src\main\AndroidManifest.xml:33:17-82
+	android:name
+		ADDED from D:\ProjFinTech\UPI_Split_App\app\src\main\AndroidManifest.xml:33:25-79
+meta-data#android.support.FILE_PROVIDER_PATHS
+ADDED from D:\ProjFinTech\UPI_Split_App\app\src\main\AndroidManifest.xml:42:13-44:58
+	android:resource
+		ADDED from D:\ProjFinTech\UPI_Split_App\app\src\main\AndroidManifest.xml:44:17-55
+	android:name
+		ADDED from D:\ProjFinTech\UPI_Split_App\app\src\main\AndroidManifest.xml:43:17-67
+uses-sdk
+INJECTED from D:\ProjFinTech\UPI_Split_App\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from D:\ProjFinTech\UPI_Split_App\app\src\main\AndroidManifest.xml
+INJECTED from D:\ProjFinTech\UPI_Split_App\app\src\main\AndroidManifest.xml
+MERGED from [androidx.compose.material3:material3:1.1.1] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\0556f004262f6c73a8941e13fc846507\transformed\jetified-material3-1.1.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material3:material3:1.1.1] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\0556f004262f6c73a8941e13fc846507\transformed\jetified-material3-1.1.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.5.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\fc640ecb30e2eee4280dafde239bc5f2\transformed\jetified-material-ripple-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.5.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\fc640ecb30e2eee4280dafde239bc5f2\transformed\jetified-material-ripple-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.5.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\96db4a08a0fce69db2e61e30e967fb8c\transformed\jetified-material-icons-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.5.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\96db4a08a0fce69db2e61e30e967fb8c\transformed\jetified-material-icons-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-extended-android:1.5.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\0f9ff3f45ff53f61fa023ce8f9938927\transformed\jetified-material-icons-extended-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-extended-android:1.5.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\0f9ff3f45ff53f61fa023ce8f9938927\transformed\jetified-material-icons-extended-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-android:1.5.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\5cabaf17790f216ac609b668f35e74fb\transformed\jetified-material-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-android:1.5.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\5cabaf17790f216ac609b668f35e74fb\transformed\jetified-material-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.5.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\df6a598806b5adb466346bc135cfe7ce\transformed\jetified-animation-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.5.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\df6a598806b5adb466346bc135cfe7ce\transformed\jetified-animation-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.5.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\da0a9e8b9543c211362135d89474ca00\transformed\jetified-animation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.5.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\da0a9e8b9543c211362135d89474ca00\transformed\jetified-animation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.5.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\598417b6f7a61dc519bbc5829e9d6f44\transformed\jetified-foundation-layout-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.5.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\598417b6f7a61dc519bbc5829e9d6f44\transformed\jetified-foundation-layout-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.5.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\a9746492c925aaaaa95e87235d35c11f\transformed\jetified-foundation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.5.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\a9746492c925aaaaa95e87235d35c11f\transformed\jetified-foundation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.5.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\215e6fe38fd69cdeeac398d485a541f1\transformed\jetified-ui-tooling-data-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.5.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\215e6fe38fd69cdeeac398d485a541f1\transformed\jetified-ui-tooling-data-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.5.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\7d152cdd03943db031a6d36af58cfa5d\transformed\jetified-ui-unit-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.5.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\7d152cdd03943db031a6d36af58cfa5d\transformed\jetified-ui-unit-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.5.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\ca67da5026e24491822be85cb51af857\transformed\jetified-ui-geometry-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.5.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\ca67da5026e24491822be85cb51af857\transformed\jetified-ui-geometry-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.5.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\23a9ba9f58aca8d6218aa0e20fa923a7\transformed\jetified-ui-util-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.5.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\23a9ba9f58aca8d6218aa0e20fa923a7\transformed\jetified-ui-util-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.5.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\a89b2e870c5e8ce43a1c188e7d835817\transformed\jetified-ui-text-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.5.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\a89b2e870c5e8ce43a1c188e7d835817\transformed\jetified-ui-text-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.5.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\4b7472fa524efeb9c0ea89584cd57708\transformed\jetified-ui-tooling-preview-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.5.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\4b7472fa524efeb9c0ea89584cd57708\transformed\jetified-ui-tooling-preview-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.5.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\048cc6db1644ec702c988c5839243d10\transformed\jetified-ui-graphics-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.5.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\048cc6db1644ec702c988c5839243d10\transformed\jetified-ui-graphics-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.5.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\33bc414d5fb9a12f0cbac9fbe10d145b\transformed\jetified-ui-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.5.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\33bc414d5fb9a12f0cbac9fbe10d145b\transformed\jetified-ui-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-test-manifest:1.5.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\9b749664e80c8a9cc9949500f651e5af\transformed\jetified-ui-test-manifest-1.5.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-test-manifest:1.5.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\9b749664e80c8a9cc9949500f651e5af\transformed\jetified-ui-test-manifest-1.5.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.5.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\c89d94fdf4c1b60295d5fdd89a46b39b\transformed\jetified-ui-tooling-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.5.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\c89d94fdf4c1b60295d5fdd89a46b39b\transformed\jetified-ui-tooling-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.8.2] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\7bb129eb3d6e39d1007b7c565bf3988b\transformed\jetified-activity-1.8.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.8.2] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\7bb129eb3d6e39d1007b7c565bf3988b\transformed\jetified-activity-1.8.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity-compose:1.8.2] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\ce822df17cd466b241eebbf84b2dcc35\transformed\jetified-activity-compose-1.8.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.8.2] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\ce822df17cd466b241eebbf84b2dcc35\transformed\jetified-activity-compose-1.8.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.8.2] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\9c6c52d1256b249e2a88ce5c64ca33fc\transformed\jetified-activity-ktx-1.8.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.8.2] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\9c6c52d1256b249e2a88ce5c64ca33fc\transformed\jetified-activity-ktx-1.8.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\858e4b4173d95bfa958e938cd451a028\transformed\jetified-customview-poolingcontainer-1.0.0\AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\858e4b4173d95bfa958e938cd451a028\transformed\jetified-customview-poolingcontainer-1.0.0\AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.emoji2:emoji2:1.4.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\2fc8f12f4cd9c22bfc72e3302f01753b\transformed\jetified-emoji2-1.4.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.4.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\2fc8f12f4cd9c22bfc72e3302f01753b\transformed\jetified-emoji2-1.4.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\bef930d6e36706b6cccdbb588c3fac67\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\bef930d6e36706b6cccdbb588c3fac67\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\a87c84264c7729903801beca01ddd4d4\transformed\lifecycle-livedata-core-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\a87c84264c7729903801beca01ddd4d4\transformed\lifecycle-livedata-core-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\c8dc0221c2db5dd2deceb5f575ee32b8\transformed\jetified-lifecycle-viewmodel-ktx-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\c8dc0221c2db5dd2deceb5f575ee32b8\transformed\jetified-lifecycle-viewmodel-ktx-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\2a726b5b72bb734d76dc2ea096a0d47b\transformed\lifecycle-viewmodel-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\2a726b5b72bb734d76dc2ea096a0d47b\transformed\lifecycle-viewmodel-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\286befd98ebe339e3e053c674e61808a\transformed\jetified-savedstate-ktx-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\286befd98ebe339e3e053c674e61808a\transformed\jetified-savedstate-ktx-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\9cd3d278f793e71174557aeff230dd78\transformed\jetified-savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\9cd3d278f793e71174557aeff230dd78\transformed\jetified-savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\a42c010f72136ba5c73916682c7adbae\transformed\jetified-lifecycle-viewmodel-savedstate-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\a42c010f72136ba5c73916682c7adbae\transformed\jetified-lifecycle-viewmodel-savedstate-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core-ktx:1.12.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\a9f1d543fb5122647167a2478ac4cbd2\transformed\jetified-core-ktx-1.12.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.12.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\a9f1d543fb5122647167a2478ac4cbd2\transformed\jetified-core-ktx-1.12.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.autofill:autofill:1.0.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\dd5da972b5782f7d1bec18633b7fe6c1\transformed\jetified-autofill-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.autofill:autofill:1.0.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\dd5da972b5782f7d1bec18633b7fe6c1\transformed\jetified-autofill-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.12.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\fa491052a0c4e52c4bc12c333827ee1c\transformed\core-1.12.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.12.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\fa491052a0c4e52c4bc12c333827ee1c\transformed\core-1.12.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\563a3fe9899f086f1a4887b621b0d1a5\transformed\lifecycle-runtime-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\563a3fe9899f086f1a4887b621b0d1a5\transformed\lifecycle-runtime-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.7.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\c99a4ef78cd164f2dcaa328db54f8b2b\transformed\jetified-lifecycle-runtime-ktx-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.7.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\c99a4ef78cd164f2dcaa328db54f8b2b\transformed\jetified-lifecycle-runtime-ktx-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.5.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\c8815accbfc4cbfd003c75f37dcfd98f\transformed\jetified-runtime-saveable-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.5.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\c8815accbfc4cbfd003c75f37dcfd98f\transformed\jetified-runtime-saveable-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.5.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\1716cee81c79dd5fd53bd5082f2551aa\transformed\jetified-runtime-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.5.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\1716cee81c79dd5fd53bd5082f2551aa\transformed\jetified-runtime-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\d2e000746f0af26c877328d1e2437fb5\transformed\jetified-annotation-experimental-1.3.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\d2e000746f0af26c877328d1e2437fb5\transformed\jetified-annotation-experimental-1.3.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\c9731e88264decd125420fbcd5b4d039\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\c9731e88264decd125420fbcd5b4d039\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\697f841a85e8602a977d7f3724799a35\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\697f841a85e8602a977d7f3724799a35\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\d7d37687df0033b78a678f862967034b\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\d7d37687df0033b78a678f862967034b\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\f9953b3adf2f840cbb4137f28a684aab\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\f9953b3adf2f840cbb4137f28a684aab\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\8c75c14c5695827d609ecd5d2823288e\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\8c75c14c5695827d609ecd5d2823288e\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\43a98697c65445bc58b35db784ccc54e\transformed\jetified-tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\43a98697c65445bc58b35db784ccc54e\transformed\jetified-tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+	android:targetSdkVersion
+		INJECTED from D:\ProjFinTech\UPI_Split_App\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from D:\ProjFinTech\UPI_Split_App\app\src\main\AndroidManifest.xml
+activity#androidx.activity.ComponentActivity
+ADDED from [androidx.compose.ui:ui-test-manifest:1.5.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\9b749664e80c8a9cc9949500f651e5af\transformed\jetified-ui-test-manifest-1.5.0\AndroidManifest.xml:23:9-25:39
+	android:exported
+		ADDED from [androidx.compose.ui:ui-test-manifest:1.5.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\9b749664e80c8a9cc9949500f651e5af\transformed\jetified-ui-test-manifest-1.5.0\AndroidManifest.xml:25:13-36
+	android:name
+		ADDED from [androidx.compose.ui:ui-test-manifest:1.5.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\9b749664e80c8a9cc9949500f651e5af\transformed\jetified-ui-test-manifest-1.5.0\AndroidManifest.xml:24:13-63
+activity#androidx.compose.ui.tooling.PreviewActivity
+ADDED from [androidx.compose.ui:ui-tooling-android:1.5.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\c89d94fdf4c1b60295d5fdd89a46b39b\transformed\jetified-ui-tooling-release\AndroidManifest.xml:23:9-25:39
+	android:exported
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.5.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\c89d94fdf4c1b60295d5fdd89a46b39b\transformed\jetified-ui-tooling-release\AndroidManifest.xml:25:13-36
+	android:name
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.5.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\c89d94fdf4c1b60295d5fdd89a46b39b\transformed\jetified-ui-tooling-release\AndroidManifest.xml:24:13-71
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\2fc8f12f4cd9c22bfc72e3302f01753b\transformed\jetified-emoji2-1.4.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\bef930d6e36706b6cccdbb588c3fac67\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\bef930d6e36706b6cccdbb588c3fac67\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\f9953b3adf2f840cbb4137f28a684aab\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\f9953b3adf2f840cbb4137f28a684aab\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\8c75c14c5695827d609ecd5d2823288e\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\8c75c14c5695827d609ecd5d2823288e\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\2fc8f12f4cd9c22bfc72e3302f01753b\transformed\jetified-emoji2-1.4.0\AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\2fc8f12f4cd9c22bfc72e3302f01753b\transformed\jetified-emoji2-1.4.0\AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\2fc8f12f4cd9c22bfc72e3302f01753b\transformed\jetified-emoji2-1.4.0\AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\2fc8f12f4cd9c22bfc72e3302f01753b\transformed\jetified-emoji2-1.4.0\AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\2fc8f12f4cd9c22bfc72e3302f01753b\transformed\jetified-emoji2-1.4.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\2fc8f12f4cd9c22bfc72e3302f01753b\transformed\jetified-emoji2-1.4.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\2fc8f12f4cd9c22bfc72e3302f01753b\transformed\jetified-emoji2-1.4.0\AndroidManifest.xml:30:17-75
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\bef930d6e36706b6cccdbb588c3fac67\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\bef930d6e36706b6cccdbb588c3fac67\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\bef930d6e36706b6cccdbb588c3fac67\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:30:17-78
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\fa491052a0c4e52c4bc12c333827ee1c\transformed\core-1.12.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.12.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\fa491052a0c4e52c4bc12c333827ee1c\transformed\core-1.12.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.12.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\fa491052a0c4e52c4bc12c333827ee1c\transformed\core-1.12.0\AndroidManifest.xml:23:9-81
+permission#com.example.upisplit.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\fa491052a0c4e52c4bc12c333827ee1c\transformed\core-1.12.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.12.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\fa491052a0c4e52c4bc12c333827ee1c\transformed\core-1.12.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.12.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\fa491052a0c4e52c4bc12c333827ee1c\transformed\core-1.12.0\AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\fa491052a0c4e52c4bc12c333827ee1c\transformed\core-1.12.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.12.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\fa491052a0c4e52c4bc12c333827ee1c\transformed\core-1.12.0\AndroidManifest.xml:26:22-94
+uses-permission#com.example.upisplit.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\fa491052a0c4e52c4bc12c333827ee1c\transformed\core-1.12.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.12.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\fa491052a0c4e52c4bc12c333827ee1c\transformed\core-1.12.0\AndroidManifest.xml:26:22-94
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\f9953b3adf2f840cbb4137f28a684aab\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\f9953b3adf2f840cbb4137f28a684aab\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\f9953b3adf2f840cbb4137f28a684aab\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\f9953b3adf2f840cbb4137f28a684aab\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\f9953b3adf2f840cbb4137f28a684aab\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\f9953b3adf2f840cbb4137f28a684aab\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\f9953b3adf2f840cbb4137f28a684aab\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\f9953b3adf2f840cbb4137f28a684aab\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\f9953b3adf2f840cbb4137f28a684aab\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\f9953b3adf2f840cbb4137f28a684aab\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\f9953b3adf2f840cbb4137f28a684aab\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\f9953b3adf2f840cbb4137f28a684aab\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\f9953b3adf2f840cbb4137f28a684aab\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\f9953b3adf2f840cbb4137f28a684aab\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\f9953b3adf2f840cbb4137f28a684aab\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\f9953b3adf2f840cbb4137f28a684aab\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\f9953b3adf2f840cbb4137f28a684aab\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\f9953b3adf2f840cbb4137f28a684aab\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\f9953b3adf2f840cbb4137f28a684aab\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\f9953b3adf2f840cbb4137f28a684aab\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Karthik Kumaran\.gradle\caches\9.0-milestone-1\transforms\f9953b3adf2f840cbb4137f28a684aab\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:50:25-92
